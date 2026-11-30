@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Casa Prática | Receitas e organização da casa</title>
-<meta name="description" content="Receitas e organização da casa sem complicação. E-book Casa Prática: a semana resolvida e os achadinhos dos posts.">
+<meta name="description" content="Receitas e organização da casa sem complicação. Achadinhos dos vídeos e o e-book Casa Prática: a semana resolvida.">
 <link rel="canonical" href="https://acasapratica.github.io/">
 <meta name="theme-color" content="#fff4e6">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Casa Prática">
 <meta property="og:url" content="https://acasapratica.github.io/">
 <meta property="og:title" content="Casa Prática">
-<meta property="og:description" content="Receitas e organização da casa sem complicação. E-book, achadinhos dos posts e dicas de organização.">
+<meta property="og:description" content="Receitas e organização da casa sem complicação. Achadinhos dos vídeos, e-book e dicas de organização.">
 <meta property="og:image" content="https://acasapratica.github.io/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,12 +41,199 @@
 
 <main>
 
-  <!-- Atalhos: os botões são montados sozinhos a partir de cada bloco com data-atalho, na ordem da página. -->
-  <nav class="atalhos" aria-label="Atalhos">
+  <!-- Prévia dos achadinhos: os mini-cards são montados sozinhos (js/site.js) a partir de cada bloco com data-atalho,
+       na ordem da página, com a imagem 540 do card, o nome do data-atalho e o selo "publi" quando o card tem.
+       O e-book entra por último. Sem preço nos mini-cards. -->
+  <nav class="atalhos" aria-label="Prévia dos achadinhos">
     <img class="atalhos-masc" src="img/m-apontando.webp" width="72" height="74" alt="">
-    <p class="atalhos-tit">Toque no que você viu no post ou no vídeo</p>
+    <p class="atalhos-tit">Toque no que você viu no vídeo</p>
     <ul id="lista-atalhos"></ul>
   </nav>
+
+  <!-- ===================== ACHADINHOS DOS VÍDEOS (Shopee, publi) ===================== -->
+  <section class="bloco" id="achadinhos">
+    <h2>Achadinhos dos vídeos</h2>
+    <p class="bloco-sub">O que apareceu nos vídeos. Toque para ver os detalhes.</p>
+
+<!--
+  ============ COMO ADICIONAR UM ACHADINHO NOVO ============
+  1. Copie o bloco abaixo (de <article ... até </article>) e cole LOGO AQUI, acima do primeiro achadinho
+     (o mais novo fica em cima).
+  2. Troque:
+     - id="ancora"        -> nome curto sem acento e sem espaço (vira o link: acasapratica.github.io/#ancora)
+     - data-atalho="..."  -> o nome do botão, igual ao que a narração fala
+     - a imagem (img/...) -> coloque o arquivo na pasta img (largura máxima 1080, WebP ou JPG).
+                             Sem foto da Shopee: use render 3D ou a panelinha.
+     - "Do vídeo: ..."    -> título do vídeo (se o produto voltou em outro vídeo, o novo vem primeiro: "Novo · Antigo")
+     - o texto e os itens -> só o que o anúncio diz + o que o vídeo diz
+     - href="..."         -> o link da tabela, sem mudar nada
+  3. O mini-card da prévia no topo aparece sozinho (com a imagem 540 do card, cortada em quadrado,
+     o nome do data-atalho e o selo "publi"), na ordem da página.
+
+    <article class="card achado" id="ancora" data-atalho="Nome do botão">
+      <img class="achado-img" src="img/arquivo-540.webp" srcset="img/arquivo-540.webp 540w, img/arquivo.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Descrição da imagem">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: Nome do vídeo</p>
+        <h3>Nome do botão</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem ...</p>
+        <p class="porque">Uma linha de por que ajuda.</p>
+        <ul class="itens">
+          <li>Item 1</li>
+          <li>Item 2</li>
+          <li>Item 3</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/XXXX" rel="sponsored nofollow">Quero ...</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+  ===========================================================
+-->
+
+    <article class="card achado" id="potes" data-atalho="Potes de vidro">
+      <img class="achado-img" src="img/potes-540.webp" srcset="img/potes-540.webp 540w, img/potes.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de uma panela quente e de três potes de vidro fechados com a comida dividida">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: A ordem certa da geladeira · Arroz com carne moída de uma panela só</p>
+        <h3>Potes de vidro</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem deixa a panela esfriando na pia antes de guardar.</p>
+        <p class="porque">O post ensina a dividir a comida em potes rasos e pequenos e guardar ainda quente, em até 2 horas.</p>
+        <ul class="itens">
+          <li>Potes de vidro hermético de 370, 640 e 1040 ml</li>
+          <li>Conjuntos de 2, 3, 5 ou 10 potes (você escolhe no anúncio)</li>
+          <li>O anúncio diz que vão ao forno, ao freezer e ao micro-ondas</li>
+          <li>Dica do post: deixe um espaço entre os potes, para o ar frio circular</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/1qdo9mbaKH" rel="sponsored nofollow">Quero os potes de vidro</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="utensilios" data-atalho="Kit de utensílios">
+      <img class="achado-img" src="img/utensilios-540.webp" srcset="img/utensilios-540.webp 540w, img/utensilios.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha segurando um pegador de macarrão com espaguete, ao lado de um balde com o kit de utensílios de silicone e cabo de bambu">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: O segredo pro molho grudar no macarrão</p>
+        <h3>Kit de utensílios</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem quer tirar o macarrão direto pra panela do molho e usar um kit só pra tudo no fogão.</p>
+        <p class="porque">Com o pegador, o macarrão vai direto da panela pro molho e a água que faz o molho grudar fica pra trás.</p>
+        <ul class="itens">
+          <li>12 peças de silicone com cabo de bambu</li>
+          <li>Vem com colher de espaguete (pegador de macarrão), escumadeira, concha e pinça</li>
+          <li>Também tem fuê, pincel, colher de arroz e espátulas</li>
+          <li>Balde para guardar tudo junto</li>
+          <li>Cor à escolha no anúncio</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/AKcY8LyaG7" rel="sponsored nofollow">Quero o kit de utensílios</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="tabuas" data-atalho="Tábuas pra carne e salada">
+      <img class="achado-img" src="img/tabuas-540.webp" srcset="img/tabuas-540.webp 540w, img/tabuas.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Ilustração da panelinha apontando para duas tábuas de corte, uma terracota e uma verde, e uma faca">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: Pare de cortar salada na tábua da carne</p>
+        <h3>Tábuas pra carne e salada</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem corta carne crua e salada no dia a dia.</p>
+        <p class="porque">Com uma tábua para carne crua e outra para salada, fica mais fácil não misturar.</p>
+        <ul class="itens">
+          <li>Kit com 2 tábuas de corte coloridas</li>
+          <li>Vem com faca e capa</li>
+          <li>Dica do post: lave com água quente e detergente entre um uso e outro</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/6L63rIdttD" rel="sponsored nofollow">Quero as tábuas</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="cheiroverde" data-atalho="Potes com escorredor">
+      <img class="achado-img" src="img/cheiroverde-540.webp" srcset="img/cheiroverde-540.webp 540w, img/cheiroverde.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de um pote com cesto escorredor cheio de cheiro-verde e de outros dois potes fechados">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: A fruta que faz sua verdura estragar · Cheiro-verde que dura até 2 semanas</p>
+        <h3>Potes com escorredor</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem sempre acaba jogando cheiro-verde fora.</p>
+        <p class="porque">Lave e escorra no cesto, seque e guarde no pote fechado: com a dica do post, o cheiro-verde dura até 2 semanas na geladeira.</p>
+        <ul class="itens">
+          <li>Kit com 3 potes: 850 ml, 1750 ml e 3300 ml</li>
+          <li>Cada pote tem cesto escorredor removível</li>
+          <li>Tampa com vedação de silicone e travas</li>
+          <li>Pote transparente, dá para ver o que tem dentro</li>
+          <li>Dica do post: forre com papel-toalha e troque se ficar úmido</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/8KrHu3eIou" rel="sponsored nofollow">Quero os potes com cesto</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="tampa" data-atalho="Tampa de micro-ondas">
+      <img class="achado-img" src="img/tampa-540.webp" srcset="img/tampa-540.webp 540w, img/tampa.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de um prato com a comida em anel, coberto por uma tampa transparente com válvula e alça, e um micro-ondas atrás">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: Pipoca de micro-ondas sem saquinho · Pare de fazer montinho no micro-ondas</p>
+        <h3>Tampa de micro-ondas</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem esquenta marmita no micro-ondas.</p>
+        <p class="porque">Tampar o prato é um dos 4 passos do post para a marmita esquentar por igual.</p>
+        <ul class="itens">
+          <li>Tampa com válvula de vapor e alça por cima</li>
+          <li>Medida do anúncio: 9 x 25,5 cm de diâmetro</li>
+          <li>Plástico transparente, dá para ver a comida</li>
+          <li>Segura os respingos dentro do micro-ondas</li>
+          <li>Dica do post: comida em anel, mexa na metade do tempo e espere 1 minuto</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/5q9wvSVsRE" rel="sponsored nofollow">Quero a tampa</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="forma" data-atalho="Assadeira e fôrma com furo">
+      <img class="achado-img" src="img/forma-540.webp" srcset="img/forma-540.webp 540w, img/forma.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de uma fôrma com furo com bolo e uma assadeira">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: Uma massa, três tortas · O erro que faz o bolo solar</p>
+        <h3>Assadeira e fôrma com furo</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem vai fazer os bolos do post.</p>
+        <p class="porque">Para assar a massa base do post: forno a 180 °C, de 35 a 40 minutos.</p>
+        <ul class="itens">
+          <li>Fôrma com furo de 24 cm</li>
+          <li>Vem com assadeira (o anúncio diz 32/37 cm)</li>
+          <li>Uma massa só, três bolos: laranja, chocolate e fubá</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/1gKEIqEyTl" rel="sponsored nofollow">Quero a fôrma</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="geladinho" data-atalho="Saquinhos de geladinho">
+      <img class="achado-img" src="img/geladinho-540.webp" srcset="img/geladinho-540.webp 540w, img/geladinho.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha ao lado de saquinhos de geladinho de vários sabores e um funil">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: O erro que deixa o geladinho duro</p>
+        <h3>Saquinhos de geladinho</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem vai fazer o geladinho do post em casa.</p>
+        <p class="porque">A receita do post rende uns 12 geladinhos, e o pacote tem 100 saquinhos.</p>
+        <ul class="itens">
+          <li>100 saquinhos para geladinho gourmet</li>
+          <li>Encha com funil, deixe um espacinho e dê um nó</li>
+          <li>Congele por pelo menos 6 horas</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/gRh6xbWVB" rel="sponsored nofollow">Quero os saquinhos</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+
+    <article class="card achado" id="portapao" data-atalho="Porta-pão hermético">
+      <img class="achado-img" src="img/portapao-540.webp" srcset="img/portapao-540.webp 540w, img/portapao.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha acenando ao lado de um pote hermético transparente com pão dentro e fatias de pão numa tábua">
+      <div class="achado-txt">
+        <p class="origem"><span class="publi">publi</span> Do vídeo: Pare de guardar pão na geladeira</p>
+        <h3>Porta-pão hermético</h3>
+        <p class="paraquem"><strong>Para quem é:</strong> quem guarda o pão na geladeira e vê ele endurecer.</p>
+        <p class="porque">Pelo post, o pão que você vai comer em 2 a 3 dias fica melhor fora da geladeira, bem fechado.</p>
+        <ul class="itens">
+          <li>Pote hermético de 1,5 L ou 2,5 L (você escolhe no anúncio)</li>
+          <li>Tampa com vedação</li>
+          <li>Transparente e empilhável</li>
+          <li>O anúncio diz que pode ir à lava-louças</li>
+          <li>Dica do post: o que passar de 2 a 3 dias vai fatiado para o congelador</li>
+        </ul>
+        <a class="btn-quero" href="https://s.shopee.com.br/1qdoA4daxZ" rel="sponsored nofollow">Quero o porta-pão</a>
+        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
+      </div>
+    </article>
+  </section>
 
   <!-- ===================== E-BOOK (produto próprio, sem publi) ===================== -->
   <section class="card ebook" id="cardapio" data-atalho="Cardápio da semana pronto">
@@ -86,171 +273,6 @@
     <p class="dica">Arraste para o lado e toque na página para ampliar.</p>
 
     <a class="btn-quero" href="https://pay.kiwify.com.br/MYIGkmI">Quero o e-book · R$ 19,90</a>
-  </section>
-
-  <!-- ===================== ACHADINHOS DOS POSTS (Shopee, publi) ===================== -->
-  <section class="bloco" id="achadinhos">
-    <h2>Achadinhos dos posts</h2>
-    <p class="bloco-sub">O que apareceu nos posts, do mais novo para o mais antigo.</p>
-
-<!--
-  ============ COMO ADICIONAR UM ACHADINHO NOVO ============
-  1. Copie o bloco abaixo (de <article ... até </article>) e cole LOGO AQUI, acima do primeiro achadinho
-     (o mais novo fica em cima).
-  2. Troque:
-     - id="ancora"        -> nome curto sem acento e sem espaço (vira o link: acasapratica.github.io/#ancora)
-     - data-atalho="..."  -> o nome do botão, igual ao que a narração fala
-     - a imagem (img/...) -> coloque o arquivo na pasta img (largura máxima 1080, WebP ou JPG).
-                             Sem foto da Shopee: use render 3D ou a panelinha.
-     - "Do post: ..."     -> nome do post
-     - o texto e os itens -> só o que o anúncio diz + o que o post diz
-     - href="..."         -> o link da tabela, sem mudar nada
-  3. O botão de atalho no topo aparece sozinho.
-
-    <article class="card achado" id="ancora" data-atalho="Nome do botão">
-      <img class="achado-img" src="img/arquivo-540.webp" srcset="img/arquivo-540.webp 540w, img/arquivo.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Descrição da imagem">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Nome do post</p>
-        <h3>Nome do botão</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem ...</p>
-        <p class="porque">Uma linha de por que ajuda.</p>
-        <ul class="itens">
-          <li>Item 1</li>
-          <li>Item 2</li>
-          <li>Item 3</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/XXXX" rel="sponsored nofollow">Quero ...</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-  ===========================================================
--->
-
-    <article class="card achado" id="cheiroverde" data-atalho="Potes com escorredor">
-      <img class="achado-img" src="img/cheiroverde-540.webp" srcset="img/cheiroverde-540.webp 540w, img/cheiroverde.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de um pote com cesto escorredor cheio de cheiro-verde e de outros dois potes fechados">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Cheiro-verde que dura até 2 semanas</p>
-        <h3>Potes com escorredor</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem sempre acaba jogando cheiro-verde fora.</p>
-        <p class="porque">Lave e escorra no cesto, seque e guarde no pote fechado: com a dica do post, o cheiro-verde dura até 2 semanas na geladeira.</p>
-        <ul class="itens">
-          <li>Kit com 3 potes: 850 ml, 1750 ml e 3300 ml</li>
-          <li>Cada pote tem cesto escorredor removível</li>
-          <li>Tampa com vedação de silicone e travas</li>
-          <li>Pote transparente, dá para ver o que tem dentro</li>
-          <li>Dica do post: forre com papel-toalha e troque se ficar úmido</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/8KrHu3eIou" rel="sponsored nofollow">Quero os potes com cesto</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-
-    <article class="card achado" id="portapao" data-atalho="Porta-pão hermético">
-      <img class="achado-img" src="img/portapao-540.webp" srcset="img/portapao-540.webp 540w, img/portapao.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha acenando ao lado de um pote hermético transparente com pão dentro e fatias de pão numa tábua">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Pare de guardar pão na geladeira</p>
-        <h3>Porta-pão hermético</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem guarda o pão na geladeira e vê ele endurecer.</p>
-        <p class="porque">Pelo post, o pão que você vai comer em 2 a 3 dias fica melhor fora da geladeira, bem fechado.</p>
-        <ul class="itens">
-          <li>Pote hermético de 1,5 L ou 2,5 L (você escolhe no anúncio)</li>
-          <li>Tampa com vedação</li>
-          <li>Transparente e empilhável</li>
-          <li>O anúncio diz que pode ir à lava-louças</li>
-          <li>Dica do post: o que passar de 2 a 3 dias vai fatiado para o congelador</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/1qdoA4daxZ" rel="sponsored nofollow">Quero o porta-pão</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-
-    <article class="card achado" id="tampa" data-atalho="Tampa de micro-ondas">
-      <img class="achado-img" src="img/tampa-540.webp" srcset="img/tampa-540.webp 540w, img/tampa.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de um prato com a comida em anel, coberto por uma tampa transparente com válvula e alça, e um micro-ondas atrás">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Pare de fazer montinho no micro-ondas</p>
-        <h3>Tampa de micro-ondas</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem esquenta marmita no micro-ondas.</p>
-        <p class="porque">Tampar o prato é um dos 4 passos do post para a marmita esquentar por igual.</p>
-        <ul class="itens">
-          <li>Tampa com válvula de vapor e alça por cima</li>
-          <li>Medida do anúncio: 9 x 25,5 cm de diâmetro</li>
-          <li>Plástico transparente, dá para ver a comida</li>
-          <li>Segura os respingos dentro do micro-ondas</li>
-          <li>Dica do post: comida em anel, mexa na metade do tempo e espere 1 minuto</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/5q9wvSVsRE" rel="sponsored nofollow">Quero a tampa</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-
-    <article class="card achado" id="potes" data-atalho="Potes de vidro">
-      <img class="achado-img" src="img/potes-540.webp" srcset="img/potes-540.webp 540w, img/potes.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de uma panela quente e de três potes de vidro fechados com a comida dividida">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Pare de esperar a comida esfriar na pia</p>
-        <h3>Potes de vidro</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem deixa a panela esfriando na pia antes de guardar.</p>
-        <p class="porque">O post ensina a dividir a comida em potes rasos e pequenos e guardar ainda quente, em até 2 horas.</p>
-        <ul class="itens">
-          <li>Potes de vidro hermético de 370, 640 e 1040 ml</li>
-          <li>Conjuntos de 2, 3, 5 ou 10 potes (você escolhe no anúncio)</li>
-          <li>O anúncio diz que vão ao forno, ao freezer e ao micro-ondas</li>
-          <li>Dica do post: deixe um espaço entre os potes, para o ar frio circular</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/1qdo9mbaKH" rel="sponsored nofollow">Quero os potes de vidro</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-
-    <article class="card achado" id="forma" data-atalho="Fôrma de bolo com furo">
-      <img class="achado-img" src="img/forma-540.webp" srcset="img/forma-540.webp 540w, img/forma.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha comemorando ao lado de uma fôrma com furo com bolo e uma assadeira">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Uma massa, 3 bolos</p>
-        <h3>Fôrma de bolo com furo</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem vai fazer os bolos do post.</p>
-        <p class="porque">Para assar a massa base do post: forno a 180 °C, de 35 a 40 minutos.</p>
-        <ul class="itens">
-          <li>Fôrma com furo de 24 cm</li>
-          <li>Vem com assadeira (o anúncio diz 32/37 cm)</li>
-          <li>Uma massa só, três bolos: laranja, chocolate e fubá</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/1gKEIqEyTl" rel="sponsored nofollow">Quero a fôrma</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-
-    <article class="card achado" id="geladinho" data-atalho="Saquinhos de geladinho">
-      <img class="achado-img" src="img/geladinho-540.webp" srcset="img/geladinho-540.webp 540w, img/geladinho.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Panelinha ao lado de saquinhos de geladinho de vários sabores e um funil">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: 4 sabores de geladinho</p>
-        <h3>Saquinhos de geladinho</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem vai fazer o geladinho do post em casa.</p>
-        <p class="porque">A receita do post rende uns 12 geladinhos, e o pacote tem 100 saquinhos.</p>
-        <ul class="itens">
-          <li>100 saquinhos para geladinho gourmet</li>
-          <li>Encha com funil, deixe um espacinho e dê um nó</li>
-          <li>Congele por pelo menos 6 horas</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/gRh6xbWVB" rel="sponsored nofollow">Quero os saquinhos</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
-
-    <article class="card achado" id="tabuas" data-atalho="Tábuas pra carne e salada">
-      <img class="achado-img" src="img/tabuas-540.webp" srcset="img/tabuas-540.webp 540w, img/tabuas.webp 1080w" sizes="(min-width: 760px) 300px, 100vw" width="540" height="405" loading="lazy" alt="Ilustração da panelinha apontando para duas tábuas de corte, uma terracota e uma verde, e uma faca">
-      <div class="achado-txt">
-        <p class="origem"><span class="publi">publi</span> Do post: Evite × Prefira na cozinha</p>
-        <h3>Tábuas pra carne e salada</h3>
-        <p class="paraquem"><strong>Para quem é:</strong> quem corta carne crua e salada no dia a dia.</p>
-        <p class="porque">Com uma tábua para carne crua e outra para salada, fica mais fácil não misturar.</p>
-        <ul class="itens">
-          <li>Kit com 2 tábuas de corte coloridas</li>
-          <li>Vem com faca e capa</li>
-          <li>Dica do post: lave com água quente e detergente entre um uso e outro</li>
-        </ul>
-        <a class="btn-quero" href="https://s.shopee.com.br/6L63rIdttD" rel="sponsored nofollow">Quero as tábuas</a>
-        <p class="nota">Abre na Shopee. Confira preço e detalhes no anúncio.</p>
-      </div>
-    </article>
   </section>
 
   <!-- ===================== ORGANIZAÇÃO DA CASA (Mercado Livre, publi) ===================== -->
