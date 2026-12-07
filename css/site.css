@@ -166,8 +166,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--salvia-esc); ou
   main, .topo, .rodape { max-width: 760px; }
   .topo { padding-top: 48px; }
   .topo h1 { font-size: 36px; }
-  #lista-atalhos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 4px 0 0; overflow: visible; }
+  #lista-atalhos { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 4px 0 0; overflow: visible; }
   .atalhos-tit { font-size: 15px; }
+  .mini-nome { font-size: 13px; padding: 7px 8px 9px; }
   .card { padding: 24px; }
   .ebook-topo { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: center; }
   .ebook-capa { margin: 0; width: 100%; }
